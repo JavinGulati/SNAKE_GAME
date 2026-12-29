@@ -1,6 +1,7 @@
 from turtle import Screen , Turtle
 import time
 from Snake import Snake
+from food import Food
 
 
 screen = Screen()
@@ -10,6 +11,7 @@ screen.title("SNAKE GAME")
 screen.tracer(0)
 
 snake = Snake()
+food = Food()
 
 screen.listen()
 screen.onkey(snake.up,"Up")
