@@ -21,9 +21,13 @@ screen.onkey(snake.right,"Right")
 game_is_on = True
 
 while game_is_on:
-    screen.update()
+    screen.update() 
     time.sleep(0.1)
 
     snake.move()
+
+    if snake.head.distance(food) < 15:
+        food.refresh()
+       
 
 screen.exitonclick() 
