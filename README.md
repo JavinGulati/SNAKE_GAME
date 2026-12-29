@@ -63,6 +63,10 @@ python MAIN.py
 4. Avoid colliding with yourself or the boundaries.
 5. Keep playing and aim for a new high score!
 
+
+<img width="603" height="630" alt="Screenshot 2026-12-29 at 5 53 31 PM" src="https://github.com/user-attachments/assets/37fd6a7c-d144-486c-91a5-1aa710acae40" />
+
+
 ## 📚 What I Learned
 
 Through this project, I explored:
@@ -71,8 +75,8 @@ Through this project, I explored:
 - Understanding game loops and movement logic.
 - Working with conditional statements and user input.
 - Implementing collision detection.
-- Building interactive applications using Python.
-
+- Building interactive applications using Python
+  
 ## 👨‍💻 Author
 
 **Javin Gulati**
